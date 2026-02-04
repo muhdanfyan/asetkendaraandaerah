@@ -1,0 +1,130 @@
+.dashboard {
+    animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    padding: 32px;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+    border-radius: var(--radius-lg);
+    color: white;
+    box-shadow: var(--shadow-lg);
+}
+
+.welcomeContent {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.welcomeTitle {
+    color: white !important;
+    margin: 0 !important;
+    font-size: 28px !important;
+    font-weight: 700 !important;
+}
+
+.welcomeContent span {
+    color: rgba(255, 255, 255, 0.8) !important;
+    font-size: 16px;
+}
+
+.dateInfo {
+    text-align: right;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 12px 20px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+}
+
+.date {
+    color: white !important;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.section {
+    margin-bottom: 24px;
+}
+
+.card {
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    height: 100%;
+    border: none !important;
+    background: var(--color-bg-secondary);
+}
+
+.card :global(.ant-card-head) {
+    border-bottom: 1px solid var(--color-border-light);
+    padding: 0 24px;
+    min-height: 56px;
+}
+
+.card :global(.ant-card-head-title) {
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+.card :global(.ant-card-body) {
+    padding: 24px;
+}
+
+/* Condition Grid */
+.conditionGrid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.conditionItem {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.conditionLabel {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.conditionLabel span {
+    font-weight: 600;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .welcome {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding: 24px;
+    }
+
+    .dateInfo {
+        text-align: center;
+        width: 100%;
+    }
+}

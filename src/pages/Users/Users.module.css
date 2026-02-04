@@ -1,0 +1,36 @@
+.container {
+    padding: 24px;
+}
+
+.header {
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.card {
+    border-radius: 20px !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.filterSection {
+    margin-bottom: 20px;
+}
+
+.userAvatar {
+    background-color: var(--color-primary);
+}
+
+.roleTag {
+    min-width: 100px;
+    text-align: center;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.nipText {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: var(--color-text-secondary);
+}

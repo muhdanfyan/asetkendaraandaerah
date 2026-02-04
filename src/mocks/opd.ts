@@ -1,0 +1,186 @@
+import type { OPD } from '@/types';
+
+/**
+ * Mock OPD (Organisasi Perangkat Daerah) data for Kota Baubau
+ */
+export const mockOPDs: OPD[] = [
+    {
+        id: 'opd-001',
+        code: 'SETDAKOT',
+        name: 'Sekretariat Daerah Kota Baubau',
+        shortName: 'Setda',
+        address: 'Jl. Betoambari No. 1, Baubau',
+        phone: '(0402) 2821001',
+        email: 'setda@baubaukota.go.id',
+        headName: 'Dr. H. Muhammad Amir, M.Si',
+        headNip: '196805121990031008',
+    },
+    {
+        id: 'opd-002',
+        code: 'BAPENDA',
+        name: 'Badan Pendapatan Daerah',
+        shortName: 'Bapenda',
+        address: 'Jl. Kartini No. 15, Baubau',
+        phone: '(0402) 2821002',
+        email: 'bapenda@baubaukota.go.id',
+        headName: 'Drs. La Ode Mustari, M.Pd',
+        headNip: '197003151995031005',
+    },
+    {
+        id: 'opd-003',
+        code: 'DPUPR',
+        name: 'Dinas Pekerjaan Umum dan Penataan Ruang',
+        shortName: 'DPUPR',
+        address: 'Jl. Sultan Hasanuddin No. 8, Baubau',
+        phone: '(0402) 2821003',
+        email: 'dpupr@baubaukota.go.id',
+        headName: 'Ir. H. La Ode Sabaruddin, MT',
+        headNip: '196712201992031006',
+    },
+    {
+        id: 'opd-004',
+        code: 'DISHUB',
+        name: 'Dinas Perhubungan',
+        shortName: 'Dishub',
+        address: 'Jl. Pelabuhan No. 5, Baubau',
+        phone: '(0402) 2821004',
+        email: 'dishub@baubaukota.go.id',
+        headName: 'La Ode Ahmad, S.STP, M.Si',
+        headNip: '198005101999031002',
+    },
+    {
+        id: 'opd-005',
+        code: 'DINKES',
+        name: 'Dinas Kesehatan',
+        shortName: 'Dinkes',
+        address: 'Jl. Dr. Wahidin No. 12, Baubau',
+        phone: '(0402) 2821005',
+        email: 'dinkes@baubaukota.go.id',
+        headName: 'dr. Hj. Wa Ode Sumarni, M.Kes',
+        headNip: '197508121998032003',
+    },
+    {
+        id: 'opd-006',
+        code: 'DINDIK',
+        name: 'Dinas Pendidikan dan Kebudayaan',
+        shortName: 'Dindik',
+        address: 'Jl. Pendidikan No. 20, Baubau',
+        phone: '(0402) 2821006',
+        email: 'dindik@baubaukota.go.id',
+        headName: 'Drs. La Hamiru, M.Pd',
+        headNip: '196509201988031004',
+    },
+    {
+        id: 'opd-007',
+        code: 'DISKOMINFO',
+        name: 'Dinas Komunikasi dan Informatika',
+        shortName: 'Diskominfo',
+        address: 'Jl. Protokol No. 3, Baubau',
+        phone: '(0402) 2821007',
+        email: 'diskominfo@baubaukota.go.id',
+        headName: 'Ahmad Fauzi, S.Kom, M.Kom',
+        headNip: '198203151999031010',
+    },
+    {
+        id: 'opd-008',
+        code: 'DINSOS',
+        name: 'Dinas Sosial',
+        shortName: 'Dinsos',
+        address: 'Jl. Pahlawan No. 7, Baubau',
+        phone: '(0402) 2821008',
+        email: 'dinsos@baubaukota.go.id',
+        headName: 'Dra. Hj. Wa Ode Kartini, M.Si',
+        headNip: '196804181990032006',
+    },
+    {
+        id: 'opd-009',
+        code: 'BPKAD',
+        name: 'Badan Pengelola Keuangan dan Aset Daerah',
+        shortName: 'BPKAD',
+        address: 'Jl. Keuangan No. 9, Baubau',
+        phone: '(0402) 2821009',
+        email: 'bpkad@baubaukota.go.id',
+        headName: 'Drs. H. La Ode Mursalim, M.M',
+        headNip: '196705201992031007',
+    },
+    {
+        id: 'opd-010',
+        code: 'BAPPEDA',
+        name: 'Badan Perencanaan Pembangunan Daerah',
+        shortName: 'Bappeda',
+        address: 'Jl. Pembangunan No. 11, Baubau',
+        phone: '(0402) 2821010',
+        email: 'bappeda@baubaukota.go.id',
+        headName: 'Ir. La Ode Hasanudin, M.T',
+        headNip: '197001251993031005',
+    },
+    {
+        id: 'opd-011',
+        code: 'DPMPTSP',
+        name: 'Dinas Penanaman Modal dan PTSP',
+        shortName: 'DPMPTSP',
+        address: 'Jl. Investasi No. 6, Baubau',
+        phone: '(0402) 2821011',
+        email: 'dpmptsp@baubaukota.go.id',
+        headName: 'La Ode Syahrul, S.E, M.M',
+        headNip: '197510101997031008',
+    },
+    {
+        id: 'opd-012',
+        code: 'DLHK',
+        name: 'Dinas Lingkungan Hidup dan Kehutanan',
+        shortName: 'DLHK',
+        address: 'Jl. Hijau No. 14, Baubau',
+        phone: '(0402) 2821012',
+        email: 'dlhk@baubaukota.go.id',
+        headName: 'Ir. Wa Ode Nurlaela, M.Si',
+        headNip: '196912151994032004',
+    },
+    {
+        id: 'opd-013',
+        code: 'INSPEKTORAT',
+        name: 'Inspektorat Daerah',
+        shortName: 'Inspektorat',
+        address: 'Jl. Pengawasan No. 2, Baubau',
+        phone: '(0402) 2821013',
+        email: 'inspektorat@baubaukota.go.id',
+        headName: 'H. La Ode Karim, S.Sos, M.M',
+        headNip: '196603201988031009',
+    },
+    {
+        id: 'opd-014',
+        code: 'KECWOL',
+        name: 'Kecamatan Wolio',
+        shortName: 'Kec. Wolio',
+        address: 'Jl. Wolio No. 1, Baubau',
+        phone: '(0402) 2821014',
+        email: 'kecwolio@baubaukota.go.id',
+        headName: 'La Ode Mansur, S.STP, M.AP',
+        headNip: '197802051999031003',
+    },
+    {
+        id: 'opd-015',
+        code: 'KECBTM',
+        name: 'Kecamatan Betoambari',
+        shortName: 'Kec. Betoambari',
+        address: 'Jl. Betoambari No. 10, Baubau',
+        phone: '(0402) 2821015',
+        email: 'kecbetoambari@baubaukota.go.id',
+        headName: 'Wa Ode Sulistiani, S.STP, M.Si',
+        headNip: '198105201999032005',
+    },
+];
+
+/**
+ * Get OPD by ID
+ */
+export const getOPDById = (id: string): OPD | undefined => {
+    return mockOPDs.find(opd => opd.id === id);
+};
+
+/**
+ * Get OPD by code
+ */
+export const getOPDByCode = (code: string): OPD | undefined => {
+    return mockOPDs.find(opd => opd.code === code);
+};

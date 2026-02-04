@@ -1,0 +1,86 @@
+.container {
+    animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 24px;
+}
+
+.stats {
+    margin-bottom: 24px;
+}
+
+.filterCard {
+    margin-bottom: 24px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    border: none !important;
+    background: var(--color-bg-secondary);
+}
+
+.tableCard {
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    border: none !important;
+    background: var(--color-bg-secondary);
+    padding: 8px;
+}
+
+.tableCard :global(.ant-table) {
+    border-radius: var(--radius-md);
+}
+
+.tableCard :global(.ant-table-thead > tr > th) {
+    background: transparent !important;
+    border-bottom: 1px solid var(--color-border-light);
+    color: var(--color-text-tertiary);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+.tableCard :global(.ant-table-tbody > tr > td) {
+    border-bottom: 1px solid var(--color-border-light);
+    padding: 16px;
+}
+
+.assetIcon {
+    width: 48px;
+    height: 48px;
+    background: var(--color-primary-bg);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: var(--color-primary);
+    box-shadow: 0 4px 12px rgba(61, 68, 180, 0.1);
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .header>div:last-child {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+}

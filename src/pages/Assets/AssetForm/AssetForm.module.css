@@ -1,0 +1,50 @@
+.container {
+    padding: 24px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.header {
+    margin-bottom: 24px;
+}
+
+.card {
+    border-radius: 24px !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    margin-bottom: 24px;
+}
+
+.sectionTitle {
+    margin-bottom: 20px !important;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.sectionTitle svg {
+    color: var(--color-primary);
+}
+
+.footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.formGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 24px;
+}
+
+@media (max-width: 768px) {
+    .formGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.uploadDragger {
+    background-color: var(--color-bg-secondary) !important;
+    border-radius: 12px !important;
+}
